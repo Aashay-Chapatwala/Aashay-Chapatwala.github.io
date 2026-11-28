@@ -1,519 +1,354 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-  <meta name="description" content="Information About Aashay-Chapatwala's Profile">
-  <meta name="author" content="Aashay-Chapatwala">
-  <link rel="icon" href="./docs/img/favicon.png">
-
-  <title>Aashay-Chapatwala</title>
-
-  <link rel="canonical" href="https://getbootstrap.com/docs/4.1/examples/product/">
-
-  <!-- Bootstrap core CSS -->
-  <link href="./docs/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom styles -->
-  <link href="./docs/css/product.css" rel="stylesheet">
-</head>
-
-<body>
-
-  <nav class="site-header sticky-top py-1 row">
-    <div class="col-6 table-dark">     
-      <img class="nav-img" src="./docs/img/infinite.png">
-      &nbsp;&nbsp; Aashay Chapatwala
-    </div>
-    <div class="col-6 d-flex flex-column flex-md-row justify-content-end">
-      <a class="py-2" href="mailto:aashay.chapatwala@gmail.com?subject=Greetings Mail from our Website" target="_blank">
-        <img class="nav-img" src="./docs/img/email.webp" />
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Aashay Chapatwala — technology leader and software engineer focused on digital experience platforms, AEM, and building empowered teams.">
+    <meta name="author" content="Aashay Chapatwala">
+    <meta name="theme-color" content="#f6f5f0">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aashay Chapatwala — Digital Experience & Engineering">
+    <meta property="og:description" content="Technology leadership, secure engineering, and AI-native development. Built around people, powered by curiosity.">
+    <meta property="og:image" content="https://aashay-chapatwala.github.io/docs/img/site-thumbnail.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Aashay Chapatwala's Trusted Handshake logo with technology, innovation, reliability and security themes.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Aashay Chapatwala — Digital Experience & Engineering">
+    <meta name="twitter:description" content="Technology leadership, secure engineering, and AI-native development.">
+    <meta name="twitter:image" content="https://aashay-chapatwala.github.io/docs/img/site-thumbnail.png">
+    <meta name="twitter:image:alt" content="Aashay Chapatwala's Trusted Handshake logo with technology, innovation, reliability and security themes.">
+    <link rel="icon" href="./docs/img/aashay-mark.svg" type="image/svg+xml">
+    <script>
+      const localHour = new Date().getHours();
+      document.documentElement.dataset.theme = localHour >= 6 && localHour < 18 ? "light" : "dark";
+      document.querySelector('meta[name="theme-color"]').content = localHour >= 6 && localHour < 18 ? "#f6f5f0" : "#171d1a";
+      document.querySelector('link[rel="icon"]').href = localHour >= 6 && localHour < 18 ? "./docs/img/aashay-mark.svg" : "./docs/img/aashay-mark-dark.svg";
+    </script>
+    <link rel="stylesheet" href="./docs/css/portfolio.css">
+    <title>Aashay Chapatwala — Digital Experience & Engineering</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Aashay Chapatwala, home">
+        <img class="brand-icon" src="./docs/img/aashay-mark.svg" alt="">
+        <span>Aashay Chapatwala</span>
       </a>
-      <a class="py-2" href="https://www.linkedin.com/in/aashay-chapatwala/" target="_blank">
-        <img class="nav-img" src="./docs/img/linkedin.webp" />
-      </a>
-      <a class="py-2" href="https://join.skype.com/uQSg6W65KWP0" target="_blank">
-        <img class="nav-img" src="./docs/img/skype.webp"></img>
-      </a>
-      <a class="nav-download" href="./docs/assets/Aashay Chapatwala-AEM-5+.pdf" target="_blank">
-        <div class="btn btn-outline-secondary"> Download Resume </div>
-      </a>
-      <a class="nav-download">
-        <div class="btn"> </div>
-      </a>
-    </div>
-  </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#credentials">Credentials</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark theme" title="Auto-switches at 6 a.m. and 6 p.m. local time">
+          <svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path></svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.4 8.4 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path></svg>
+        </button>
+      </nav>
+    </header>
 
-  <div class="position-relative overflow-hidden p-3 p-md-5 m-md-3 text-center bg-light">
-    <div class="col-md-5 p-lg-5 mx-auto my-5">
-      <h1 class="display-4 font-weight-normal">Welcome Visitors!</h1>
-      <p class="lead font-weight-normal">
-        <strong>I am technology atheist</strong><br>
-        Irrespective of the technology common goal is to serve the consumer with better experiences.
-      </p>
-    </div>
-    <div class="product-device shadow-sm d-none d-md-block"></div>
-    <div class="product-device product-device-2 shadow-sm d-none d-md-block"></div>
-  </div>
-  <div class="bg-dark d-md-flex flex-md-equal w-100 my-md-3 pl-md-3">
-    <div class="bg-dark mr-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center text-white overflow-hidden">
-      <div class="my-3 py-3">
-        <h2 class="display-5">Technologies/Tools Explored</h2>
-        <p class="lead">My primary skills are in backend development but I will consider myself fortunate to be able to
-          work on these Full Stack technologies.
-          Java, Python, CQ5, AEM 6 onwards, CSS, JavaScript, HTML5, Solr, Akamai, Springboot, Maven, Gradle, Yarn, NPM,
-          Node, Stencils, Microsoft Office suite, Angular, PCF etc. </p>
-      </div>
-      <div class="bg-light shadow-sm mx-auto" style="width: 80%; border-radius: 21px 21px 21px 21px;"> height: 300px;
-        <div class="container">
-          <div class="row">
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/java.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/python.webp" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/cq.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/aem.png" />
-            </div>
+    <main id="main">
+      <section id="home" class="hero section-shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> Pune, India <span class="eyebrow-divider">/</span> Mastercard</p>
+          <h1>Technology should make the <span class="text-accent">experience</span> better.</h1>
+          <p class="hero-summary">I’m Aashay — an engineering leader and software professional working at the intersection of global payments, digital experience, thoughtful technology, and empowered teams for leading fintech company.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">Explore my work <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="./docs/assets/Aashay%20Chapatwala-AEM-5%2B.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
           </div>
-          <div class="row">
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/css.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/html5.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/js.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/solr.webp" />
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/akamai.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/springboot.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/maven.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/gradle.png" />
-            </div>
-          </div>
-          <div class="row">
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/yarn.webp" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/npm.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/nodejs.png" />
-            </div>
-            <div class="col-sm col-md-3">
-              <img class="btn btn-outline-secondary grid" src="./docs/img/stenciljs.png" />
-            </div>
+          <div class="hero-note">
+            <span class="note-line"></span>
+            <p>Technology is a means, not the mission.<br><strong>Better outcomes for people are.</strong></p>
           </div>
         </div>
-      </div>
-      <div class="row"><br /></div>
-    </div>
-  </div>
+        <div class="hero-art">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="./docs/img/curious-robot.png">
+            <img class="hero-robot" src="./docs/img/curious-robot.gif" width="480" height="480" alt="A friendly robot waving beside floating code blocks.">
+          </picture>
+          <script>
+            if (document.documentElement.dataset.theme === "dark") {
+              document.querySelector(".hero-art source").srcset = "./docs/img/curious-robot-dark.png";
+              document.querySelector(".hero-robot").src = "./docs/img/curious-robot-dark.gif";
+            }
+          </script>
+          <button class="animation-toggle" type="button" aria-pressed="false" hidden>Pause animation</button>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> Scroll to discover</a>
+      </section>
 
-  <!-- Experience timeline -->
-  <div class="d-md-flex flex-md-equal w-100 my-md-3 pl-md-3">
-    <div class="bg-light mr-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
-      <div class="my-3 p-3">
-        <h2 class="display-5">Experience timeline</h2>
-        <p class="lead">Organizations which were fortunate to have me &#128521;</p>
-      </div>
-      <div class="bg-dark shadow-sm mx-auto" style="width: 80%; border-radius: 21px;" data-toggle="tooltip"
-        title="Click on Company Logo to get more Information">
-        <div class="row"><br /></div>
-        <div class="row">
-          <div class="col-sm col-md-4">
-            <button type="button" class="btn btn-secondary" data-toggle="modal" data-target="#mastercard">
-              <img class="grid" src="./docs/img/mastercard.png" />
-            </button>
-          </div>
-          <div class="col-sm col-md-4">
-            <button type="button" class="btn btn-secondary" data-toggle="modal" data-target="#Nextrow">
-              <img class="grid" src="./docs/img/nextrow.png" />
-            </button>
-          </div>
-          <div class="col-sm col-md-4">
-            <button type="button" class="btn btn-secondary" data-toggle="modal" data-target="#Infosys">
-              <img class="grid" src="./docs/img/infosys.jpeg" />
-            </button>
+      <section id="about" class="about section-shell section-pad">
+        <div class="section-heading">
+          <p class="eyebrow"><span class="section-index">01</span><span aria-hidden="true">/</span> A little about me</p>
+          <h2>Leading with curiosity.<br><span class="text-muted">Delivering with care.</span></h2>
+          <img class="about-photo" src="./docs/img/profile.jpg" width="420" height="420" alt="Portrait of Aashay Chapatwala" loading="lazy">
+        </div>
+        <div class="about-content">
+          <p class="about-lead">I believe great technology is the kind people barely notice — because it simply makes their work and lives better.</p>
+          <p>Across my work, I’ve covered Crossborder payments platforms, Biometric Authentication Experiences, Enterprise content management, Digital experience platforms. At Mastercard, I’ve moved from hands-on engineering to solving complex technology problems to leading the complex delivery and supporting teams in doing their best work.</p>
+          <p>Colleagues describe me as analytical, dependable, and supportive: someone who enjoys untangling difficult problems, sharing context, and keeping quality high while moving forward together.</p>
+          <div class="about-meta">
+            <span><i>Based in</i> Pune, Maharashtra</span>
+            <span><i>Currently at</i> Mastercard</span>
+            <span><i>Outside work</i>Animal welfare, Nature preservation, Hiking</span>
           </div>
         </div>
+      </section>
 
-        <!-- Mastercard Modal -->
-        <div class="modal fade" id="mastercard" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
-          aria-hidden="true">
-          <div class="modal-dialog" role="document">
-            <div class="modal-content">
-              <div class="modal-header">
-                <h5 class="modal-title" id="exampleModalLabel">Mastercard</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                  <span aria-hidden="true">&times;</span>
-                </button>
-              </div>
-              <div class="modal-body">
-                <div>
-                  <ul class="list-group list-inline-item ">
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Title: </strong>
-                      <div>Senior Software Engineer</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Period: </strong>
-                      <div>Feb 2020 – Present</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Location: </strong>
-                      <div>Pune Area, India</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Technologies: </strong>
-                      <div>AEM 6.3, solr, Bamboo, Sonar, Bitbucket, Agile</div>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="row"><br /></div>
-
-                <div>
-                  <ul class="list-group list-inline-item ">
-                    <li class="list-group-item">
-                      <strong>Title: </strong>
-                      <div>Software Engineer Developer II</div>
-                    </li>
-                    <li class="list-group-item">
-                      <strong>Period: </strong>
-                      <div>Jul 2019 – Feb 2020</div>
-                    </li>
-                    <li class="list-group-item">
-                      <strong>Location: </strong>
-                      <div>Pune Area, India</div>
-                    </li>
-                    <li class="list-group-item">
-                      <strong>Technologies: </strong>
-                      <div>Jenkins, Maven, DXP, Solr</div>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="row"><br /></div>
-
-                <div>
-                  <ul class="list-group list-inline-item ">
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Title: </strong>
-                      <div>Associate Senior Engineer</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Period: </strong>
-                      <div>Oct 2018 – Jul 2019</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Location: </strong>
-                      <div>Pune Area, India</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Technologies: </strong>
-                      <div>Custom SPA editor</div>
-                    </li>
-                  </ul>
-                </div>
-              </div>
+      <section id="experience" class="experience section-pad">
+        <div class="section-shell">
+          <div class="section-heading heading-inline">
+            <div>
+              <p class="eyebrow"><span class="section-index">02</span><span aria-hidden="true">/</span> The journey</p>
+              <h2>Experience, <span class="text-muted">in chapters.</span></h2>
             </div>
+            <p class="heading-aside">A decade of learning, building, and growing alongside great teams.</p>
           </div>
-        </div>
-        <!-- Nextrow Modal -->
-        <div class="modal fade" id="Nextrow" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
-          aria-hidden="true">
-          <div class="modal-dialog" role="document">
-            <div class="modal-content">
-              <div class="modal-header">
-                <h5 class="modal-title" id="exampleModalLabel">Nextrow</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                  <span aria-hidden="true">&times;</span>
-                </button>
-              </div>
-              <div class="modal-body">
-                <div>
-                  <ul class="list-group list-inline-item ">
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Title: </strong>
-                      <div>Senior AEM Developer</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Period: </strong>
-                      <div>Aug 2017 – Oct 2018</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Location: </strong>
-                      <div>Pune Area, India</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Technologies: </strong>
-                      <div>AEM 6.3, solr, Bamboo, Sonar, Bitbucket, Agile</div>
-                    </li>
-                  </ul>
+          <div class="timeline">
+            <article class="timeline-item is-open">
+              <div class="timeline-date"><span>2018 — NOW</span><i></i></div>
+              <div class="timeline-card">
+                <div class="timeline-topline"><span class="company-kicker">GLOBAL PAYMENTS & TECHNOLOGY</span><span class="timeline-location map-pin">Pune, India</span></div>
+                <h3><a href="https://www.linkedin.com/company/3015/" target="_blank" rel="noopener">Mastercard</a></h3>
+                <p class="role-summary">Engineering, solution leadership & digital experience</p>
+                <button class="details-toggle" type="button" aria-expanded="true"><span>Role highlights</span><span class="toggle-icon" aria-hidden="true">−</span></button>
+                <div class="timeline-details">
+                  <div class="role-entry">
+                    <span class="role-years">Oct 2024 — Present</span>
+                    <div>
+                      <h4>Manager, Software Engineering (CNPF)</h4>
+                      <p><span class="map-pin">Pune, Maharashtra, India</span> · Hybrid</p>
+                      <p>Commercial & New Payment Flows: Cross Border Payment Services, Customer onboarding Workflows, Transaction processing and configuration management.</p>
+                      <p><strong class="text-accent">AI-native, spec-driven development</strong> using <strong>OpenSpec</strong>.</p>
+                      <div class="tech-tags"><span>Hazelcast</span><span>Redis</span><span>MongoDB</span><span>Actor-based model</span><span>AWS</span><span>EC2</span><span>DocumentDB</span><span>Kubernetes</span><span>Docker</span><span>S3</span><span>CodeBuild</span><span>Grafana</span><span>Dynatrace</span><span>Splunk Cloud</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Jul 2023 — Oct 2024 · 1 yr 4 mos</span>
+                    <div>
+                      <h4>Lead Software Engineer (CORE)</h4>
+                      <p><span class="map-pin">Pune, Maharashtra, India</span> · Hybrid</p>
+                      <p>Digital Authentication Services, FIDO2, 3DS, Secure Remote Commerce and Mastercard Checkout Services. System design with PlantUML, HLD and LLD; resiliency, circuit breakers and OpenAPI integrations.</p>
+                      <div class="tech-tags"><span>OAuth 1.0</span><span>mTLS</span><span>NetStorage</span><span>BrowserStack</span><span>OpenAPI</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Sep 2021 — Jul 2023 · 1 yr 11 mos</span>
+                    <div>
+                      <h4>Lead Software Engineer (TECH)</h4>
+                      <p><span class="map-pin">Pune, Maharashtra, India</span></p>
+                      <p>AEM as a Cloud Service, API gateway and service discovery. Project management, thought leadership, strategic planning, leadership, system design and architecture, and cloud-native design.</p>
+                      <div class="tech-tags"><span>AEMaaCS</span><span>API gateway</span><span>Service discovery</span><span>Cloud-native design</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Feb 2020 — Sep 2021 · 1 yr 8 mos</span>
+                    <div>
+                      <h4>Senior Software Engineer</h4>
+                      <p><span class="map-pin">Pune, Maharashtra, India</span></p>
+                      <p>AEM 6.5, Stencil, microservices, Spring Boot and Angular, with Apache, F5 and Akamai.</p>
+                      <div class="tech-tags"><span>AEM 6.5</span><span>Spring Boot</span><span>Angular</span><span>TypeScript</span><span>Apache</span><span>F5</span><span>Akamai</span><span>StencilJs</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Jul 2019 — Feb 2020 · 8 mos</span>
+                    <div>
+                      <h4>Software Engineer Developer II</h4>
+                      <p><span class="map-pin">Pune, Maharashtra, India</span> · On-site</p>
+                      <p>Digital experience platforms and Adobe Experience Manager, with Jenkins, Solr, Adobe Analytics, Gradle and Checkmarx.</p>
+                      <div class="tech-tags"><span>AEM</span><span>DXP</span><span>Jenkins</span><span>Solr</span><span>Adobe Analytics</span><span>Gradle</span><span>Checkmarx</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Oct 2018 — Jul 2019 · 10 mos</span>
+                    <div>
+                      <h4>Associate Senior Engineer</h4>
+                      <p><span class="map-pin">Pune, Maharashtra, India</span> · On-site</p>
+                      <p>Custom SPA editor, product exploration, requirement analysis and estimations, and Content Fragments.</p>
+                      <div class="tech-tags"><span>AEM</span><span>SPA editor</span><span>Content Fragments</span><span>Requirement analysis</span></div>
+                    </div>
+                  </div>
                 </div>
               </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date"><span>2017 — 2018</span><i></i></div>
+              <div class="timeline-card">
+                <div class="timeline-topline"><span class="company-kicker">DIGITAL EXPERIENCE</span><span class="timeline-location map-pin">Pune, India</span></div>
+                <h3><a href="https://www.linkedin.com/company/2341274/" target="_blank" rel="noopener">NextRow Digital</a></h3>
+                <p class="role-summary">Senior AEM Developer <span class="role-years">· Aug 2017 — Oct 2018</span></p>
+                <button class="details-toggle" type="button" aria-expanded="false"><span>Role highlights</span><span class="toggle-icon" aria-hidden="true">+</span></button>
+                <div class="timeline-details" hidden>
+                  <div class="role-entry">
+                    <span class="role-years">Aug 2017 — Oct 2018 · 1 yr 3 mos</span>
+                    <div>
+                      <h4>Senior AEM Developer</h4>
+                      <p><span class="map-pin">Pune Area, India</span> · On-site</p>
+                      <p>Finance and web applications using Adobe Experience Manager 6.3, Solr and Agile delivery leveraging CICD tools.</p>
+                      <div class="tech-tags"><span>AEM 6.3</span><span>Solr</span><span>Bamboo</span><span>Sonar</span><span>Bitbucket</span><span>Agile</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-date"><span>2015 — 2017</span><i></i></div>
+              <div class="timeline-card">
+                <div class="timeline-topline"><span class="company-kicker">CONSULTING & TECHNOLOGY</span><span class="timeline-location map-pin">Pune & Mysuru, India</span></div>
+                <h3><a href="https://www.linkedin.com/company/1283/" target="_blank" rel="noopener">Infosys</a></h3>
+                <p class="role-summary">Engineering Foundation <span class="role-years">· Jun 2015 — Aug 2017 · 2 yrs 3 mos</span></p>
+                <button class="details-toggle" type="button" aria-expanded="false"><span>Role highlights</span><span class="toggle-icon" aria-hidden="true">+</span></button>
+                <div class="timeline-details" hidden>
+                  <div class="role-entry">
+                    <span class="role-years">Jun 2017 — Aug 2017 · 3 mos</span>
+                    <div>
+                      <h4>Senior System Engineer</h4>
+                      <p><span class="map-pin">Pune Area, India</span> · On-site</p>
+                      <p>AEM 6.1, LDAP, single sign-on, Maven and Git.</p>
+                      <div class="tech-tags"><span>AEM 6.1</span><span>CQ5</span><span>LDAP</span><span>SSO</span><span>Maven</span><span>Git</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Nov 2015 — Jun 2017 · 1 yr 8 mos</span>
+                    <div>
+                      <h4>System Engineer</h4>
+                      <p><span class="map-pin">Pune/Pimpri-Chinchwad Area</span></p>
+                      <p>Adobe CQ 5.6 and AEM 6.0/6.1 implementations using Waterfall delivery.</p>
+                      <div class="tech-tags"><span>AEM 6.1</span><span>AEM 6.0</span><span>CQ 5.6</span><span>CQ5</span><span>Waterfall</span></div>
+                    </div>
+                  </div>
+                  <div class="role-entry">
+                    <span class="role-years">Jun 2015 — Nov 2015 · 6 mos</span>
+                    <div>
+                      <h4>System Engineer Trainee</h4>
+                      <p><span class="map-pin">Mysuru Area, India</span></p>
+                      <p>Training in Python, SQL, J2EE and JSP.</p>
+                      <div class="tech-tags"><span>Python</span><span>SQL</span><span>J2EE</span><span>JSP</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="expertise" class="expertise section-shell section-pad">
+        <div class="section-heading heading-inline">
+          <div>
+            <p class="eyebrow"><span class="section-index">03</span><span aria-hidden="true">/</span> What I bring</p>
+            <h2>Experience across<br><span class="text-muted">the whole stack.</span></h2>
+          </div>
+          <p class="heading-aside">The right tool is the one that makes the experience simpler, faster, and more useful.</p>
+        </div>
+        <div class="skill-filters" role="group" aria-label="Filter expertise">
+          <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Everything <span>9</span></button>
+          <button class="filter-chip" type="button" data-filter="architecture" aria-pressed="false">Architecture</button>
+          <button class="filter-chip" type="button" data-filter="engineering" aria-pressed="false">Engineering</button>
+          <button class="filter-chip" type="button" data-filter="platforms" aria-pressed="false">Platforms</button>
+          <button class="filter-chip" type="button" data-filter="delivery" aria-pressed="false">Ways of working</button>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-category="architecture"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="architecture" aria-hidden="true"></span><h3>Design & Architecture</h3><p>Designing a Scalable, Reliable & Highly available System and architecture, HLD and LLD with PlantUML, cloud-native and microservices design, API gateway, service discovery and resiliency patterns</p><span class="skill-category">ARCHITECTURE</span></article>
+          <article class="skill-card" data-category="architecture"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="security" aria-hidden="true"></span><h3>Security & Compliance</h3><p>Building secure systems protected by Digital authentication with FIDO2 and 3DS, OAuth 2.0, OAuth 1.0, mTLS, LDAP and single sign-on. Checkmarx One Cloud and Github Advance Security (CodelQL and Dependabot) for application code security and vulnerability scanning. Ensuring compliance with global policies such as DORA, while overseeing the Consent and Data management portal, Cookie consent, and Privacy</p><span class="skill-category">ARCHITECTURE</span></article>
+          <article class="skill-card" data-category="engineering"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="backend" aria-hidden="true"></span><h3>Backend engineering</h3><p> Building enterprise applications and developing backend services with Java, Spring Boot, Python, Node.js, and APIs, using both microservices and monoliths</p><span class="skill-category">ENGINEERING</span></article>
+          <article class="skill-card" data-category="engineering"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="web" aria-hidden="true"></span><h3>Modern web Technologies</h3><p>Using Typescript, JavaScript, HTML 5, CSS, Angular, and Stencil to build a site that meets accessibility standards and performs highly, with core web vitals in mind</p><span class="skill-category">ENGINEERING</span></article>
+          <article class="skill-card" data-category="engineering"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="database" aria-hidden="true"></span><h3>Database Engineering</h3><p>Built experience with highly available systems that use near-real-time replication, including SQL databases like Oracle with Golden Gate and Postgres with Synchronus replication; caching technologies like Redis; and NoSQL databases like mongoDB/DocumentDb, with full backups and periodic snapshots for restoration. </p><span class="skill-category">ENGINEERING</span></article>
+          <article class="skill-card" data-category="platforms"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="search" aria-hidden="true"></span><h3>Search & discovery</h3><p>Built highly optimized search tools using Apache Solr, enterprise search, indexing, and search relevance.</p><span class="skill-category">PLATFORMS</span></article>
+          <article class="skill-card" data-category="platforms"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="content" aria-hidden="true"></span><h3>Content management services</h3><p><strong>Adobe Experience Manager</strong> — AEM 6.1 through 6.5, Adobe CQ, enterprise CMS and component-based authoring, Blueprints, Localization, Asset management, Workflows and many more capabilities</p><p><strong>AEM as a Cloud Service</strong> — Adobe Experience Manager Cloud Service and migration experience</p><span class="skill-category">PLATFORMS</span></article>
+          <article class="skill-card" data-category="platforms"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="edge" aria-hidden="true"></span><h3>Content & Edge delivery</h3><p>Akamai serves as the CDN, edge service provider, and asset provider, with NetStorage supporting web performance and the reliable delivery of digital experiences.</p><span class="skill-category">PLATFORMS</span></article>
+          <article class="skill-card" data-category="delivery"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="delivery" aria-hidden="true"></span><h3>Reliable delivery</h3><p>Using Agile ways of working, integrate CI/CD into SDLC & ADLC, and measure code quality from SCM platforms like bitbucket & github using Maven, Gradle, and build tooling.</p><span class="skill-category">WAYS OF WORKING</span></article>
+          <article class="skill-card" data-category="delivery"><span class="skill-number" aria-hidden="true"></span><span class="skill-symbol" data-icon="team" aria-hidden="true"></span><h3>Team leadership</h3><p>Solution leadership, team empowerment with empathy, cross-team communication and mentoring demonstrating leading with care leadership style</p><span class="skill-category">WAYS OF WORKING</span></article>
+        </div>
+        <p class="skills-footnote">Also explored: PCF, Yarn, npm, Microsoft Azure, Microsoft Office and more.</p>
+      </section>
+
+      <section id="credentials" class="credentials section-pad">
+        <div class="section-shell">
+          <div class="section-heading heading-inline">
+            <div>            <p class="eyebrow"><span class="section-index">04</span><span aria-hidden="true">/</span> Learning never stops</p><h2>Credentials & <span class="text-muted">community.</span></h2></div>
+            <p class="heading-aside">A few milestones in a career built on learning and giving back.</p>
+          </div>
+          <div class="credentials-layout">
+            <div class="credential-list">
+              <h3 class="subheading">Certifications & training</h3>
+              <a class="credential-row" href="https://app.pluralsight.com/achievements/share/03cf0726-4f20-435a-bfca-04fc142621ea" target="_blank" rel="noopener"><span class="credential-year">2023</span><span><strong>AZ-900 Microsoft Azure Fundamentals</strong><small>Pluralsight · February 2023</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://www.credly.com/badges/bb2c6991-6c3f-4b3c-ba7c-a70d0ecfbd07/linked_in_profile" target="_blank" rel="noopener"><span class="credential-year">2023</span><span><strong>Microsoft Certified: Azure Fundamentals</strong><small>Microsoft · February 2023</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://www.linkedin.com/in/aashay-chapatwala/" target="_blank" rel="noopener"><span class="credential-year">2022</span><span><strong>Marketing Technology Fundamentals</strong><small>MMA Global · November 2022</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://www.credly.com/badges/74f2092e-be91-4af5-8333-2082e57acf30/linked_in_profile" target="_blank" rel="noopener"><span class="credential-year">2022</span><span><strong>Adobe Certified Expert</strong><small>AEM as a Cloud Service Migration · September 2022</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://app.pluralsight.com/learner/user/courses/spring-framework-spring-boot-actuator/certificate" target="_blank" rel="noopener"><span class="credential-year">2020</span><span><strong>Spring Boot Actuator</strong><small>Pluralsight · October 2020</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://app.pluralsight.com/learner/user/courses/creating-first-spring-boot-application/certificate" target="_blank" rel="noopener"><span class="credential-year">2020</span><span><strong>Spring Framework</strong><small>Pluralsight · October 2020</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://www.youracclaim.com/badges/225011f2-dd09-4603-8c8a-49c4bc64d1c6/linked_in_profile" target="_blank" rel="noopener"><span class="credential-year">2016</span><span><strong>Adobe Certified Expert</strong><small>AEM Developer · December 2016</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://www.linkedin.com/in/aashay-chapatwala/" target="_blank" rel="noopener"><span class="credential-year">2015</span><span><strong>Sun Certified Java Developer</strong><small>Oracle · December 2015</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://www.youracclaim.com/badges/c8ca3c32-d45c-4027-8cd8-87833a51102d/linked_in_profile" target="_blank" rel="noopener"><span class="credential-year">—</span><span><strong>Adobe Certified Master</strong><small>Adobe Experience Manager Sites Architect</small></span><span class="credential-arrow">↗</span></a>
+              <a class="credential-row" href="https://app.pluralsight.com/learner/user/courses/enterprise-search-using-apache-solr/certificate" target="_blank" rel="noopener"><span class="credential-year">—</span><span><strong>Enterprise Search using Apache Solr</strong><small>Pluralsight training</small></span><span class="credential-arrow">↗</span></a>
             </div>
+            <aside class="education-card">
+              <span class="education-mark"></span>
+              <p class="eyebrow">EDUCATION</p>
+              <h3>
+                <a class="education-brand" href="https://www.svnit.ac.in/" target="_blank" rel="noopener">
+                  <img src="./docs/img/svnit-logo.png" width="1068" height="1024" alt="Sardar Vallabhbhai National Institute of Technology Surat logo" loading="lazy">
+                  <span>National Institute of Technology Surat</span>
+                </a>
+              </h3>
+              <p>Bachelor in Technology</p>
+              <span class="volunteer-years">2011 — 2015</span>
+              <div class="card-rule"></div>
+              <p class="eyebrow">COMMUNITY</p>
+              <a class="prayas-brand" href="https://prayas4development.org/" target="_blank" rel="noopener">
+                <img src="./docs/img/prayas-logo.jpg" alt="Prayas logo">
+                <span>Prayas</span>
+              </a>
+              <p class="prayas-full-name">Organisation for Sustainable Development</p>
+              <p>Volunteer supporting animal welfare and care for injured and homeless animals.</p>
+              <span class="volunteer-years">Volunteering since 2010</span>
+            </aside>
           </div>
-        </div>
-        <!-- Infosys Modal -->
-        <div class="modal fade" id="Infosys" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
-          aria-hidden="true">
-          <div class="modal-dialog" role="document">
-            <div class="modal-content">
-              <div class="modal-header">
-                <h5 class="modal-title" id="exampleModalLabel">Infosys</h5>
-                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                  <span aria-hidden="true">&times;</span>
-                </button>
-              </div>
-              <div class="modal-body">
-                <div>
-                  <ul class="list-group list-inline-item">
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Title: </strong>
-                      <div>Senior System Engineer</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Period: </strong>
-                      <div>Jun 2017 – Aug 2017</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Location: </strong>
-                      <div>Pune Area, India</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Technologies: </strong>
-                      <div>AEM 6.1, GIT, Maven</div>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="row"><br /></div>
-
-                <div>
-                  <ul class="list-group list-inline-item">
-                    <li class="list-group-item">
-                      <strong>Title: </strong>
-                      <div>System Engineer</div>
-                    </li>
-                    <li class="list-group-item">
-                      <strong>Period: </strong>
-                      <div>Nov 2015 – Jun 2017 </div>
-                    </li>
-                    <li class="list-group-item">
-                      <strong>Location: </strong>
-                      <div>Pune Area, India</div>
-                    </li>
-                    <li class="list-group-item">
-                      <strong>Technologies: </strong>
-                      <div>CQ 5.6, AEM 6.0, AEM 6.1, Waterfall</div>
-                    </li>
-                  </ul>
-                </div>
-
-                <div class="row"><br /></div>
-
-                <div>
-                  <ul class="list-group list-inline-item ">
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Title: </strong>
-                      <div>System Engineer Trainee</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Period: </strong>
-                      <div>Jun 2015 – Nov 2015</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Location: </strong>
-                      <div>Mysuru, India</div>
-                    </li>
-                    <li class="list-group-item list-group-item-dark">
-                      <strong>Technologies: </strong>
-                      <div>Skilled on Python, SQL, J2EE</div>
-                    </li>
-                  </ul>
-                </div>
-              </div>
+          <div class="recommendations">
+            <p class="eyebrow">IN THEIR WORDS</p>
+            <div class="recommendation-grid">
+              <blockquote><p>“A key person who drove complex projects forward, with strong analytical skills and deep CMS expertise.”</p><cite>— Mastercard colleague</cite></blockquote>
+              <blockquote><p>“A supportive and dedicated solution lead, committed to helping teams succeed.”</p><cite>— Colleague & cross-team partner</cite></blockquote>
             </div>
+            <a class="text-link" href="https://www.linkedin.com/in/aashay-chapatwala/" target="_blank" rel="noopener">Read recommendations on LinkedIn <span aria-hidden="true">↗</span></a>
           </div>
         </div>
+      </section>
 
-        <div class="row"><br /></div>
+      <section id="contact" class="contact section-shell">
+        <div class="contact-orb" aria-hidden="true"></div>
+        <div class="contact-content">
+          <p class="eyebrow">A good conversation starts somewhere</p>
+          <h2>Have a challenge<br>worth <span>solving?</span></h2>
+          <p>I’m always glad to connect with people who care about technology, teams, and better experiences.</p>
+          <a class="button button-light" href="mailto:aashay.chapatwala@gmail.com?subject=Hello%20Aashay">Get in touch <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-links">
+          <a href="https://www.linkedin.com/in/aashay-chapatwala/" target="_blank" rel="noopener">LinkedIn <span>↗</span></a>
+          <a href="mailto:aashay.chapatwala@gmail.com">Email <span>↗</span></a>
+          <a href="./docs/assets/Aashay%20Chapatwala-AEM-5%2B.pdf" target="_blank" rel="noopener">Résumé <span>↗</span></a>
+        </div>
+      </section>
+    </main>
 
+    <footer class="site-footer section-shell">
+      <a class="brand" href="#home"><img class="brand-icon" src="./docs/img/aashay-mark.svg" alt=""><span>Aashay Chapatwala</span></a>
+      <p>Built around people, powered by curiosity.</p>
+      <div class="visitor-counter">
+        <span>Site visits</span>
+        <a href="https://www.freevisitorcounters.com/en/home/stats/id/816866" target="_blank" rel="noopener noreferrer" aria-label="View aggregate visitor-count statistics">
+          <img src="https://www.freevisitorcounters.com/en/counter/render/816866/t/5" alt="Aggregate site visitor count" referrerpolicy="no-referrer">
+        </a>
       </div>
-      <div class="row"><br /></div>
-    </div>
-  </div>
-
-  <!-- Comments from colleagues 
-  <div class="d-md-flex flex-md-equal w-100 my-md-3 pl-md-3">
-    <div class="bg-light mr-md-3 pt-3 px-3 pt-md-5 px-md-5 text-center overflow-hidden">
-      <div class="my-3 p-3">
-        <h2 class="display-5">What my colleagues think about me</h2>
-      </div>
-    </div>
-  </div>
-  <div class="row bg-dark"><br /></div>
-  <div id="carouselExampleIndicators" class="carousel slide bg-dark" data-interval="5000" data-ride="carousel" style="padding: 10px;">
-    <div class="carousel-inner" style="opacity: 0.8;">
-      <div class="carousel-item active">
-        <img class="d-block w-100" src="./docs/img/recognition/abhishek-award.png" alt="First slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/abhishek-donate.png" alt="Second slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/abhishek-mccom-us.png" alt="Third slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/adheesh.png" alt="Forth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/antriksh.png" alt="Fifth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/anurag.png" alt="sixth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/arshina.png" alt="seventh slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/michael.png" alt="eighth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/mamta.png" alt="ninth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/mitesh.png" alt="tenth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/shallu.png" alt="eleventh slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/nitin.png" alt="twevth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/dharmapal.png" alt="thirteenth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/kv.png" alt="forteenth slide">
-      </div>
-      <div class="carousel-item">
-        <img class="d-block w-100" src="./docs/img/recognition/bhanu-b.png" alt="fifteenth slide">
-      </div>
-    </div>
-    <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
-      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-      <span class="sr-only">Previous</span>
-    </a>
-    <a class="carousel-control-next" href="#carouselExampleIndicators" role="button" data-slide="next">
-      <span class="carousel-control-next-icon" aria-hidden="true"></span>
-      <span class="sr-only">Next</span>
-    </a>
-  </div>-->
-
-  <div class="row bg-dark"><br /></div>
-
-  <footer class="container py-5 ">
-    <div class="col-12">
-    </div class="col-6">
-    <div class="col-md">
-      <p class="d-block mb-3 text-muted">
-      <h1 class="display-4 font-weight-normal">Thank you for Visiting!</h1>
-      </p>
-    </div>
-    </div>
-    <div class="col-6 col-md row">
-      <h5 class="col-12">Let's get in touch on any of these platforms.</h5>
-      <ul class="list-unstyled text-small row col-6">
-        <li>
-          <a class="text-muted" href="mailto:aashay.chapatwala@gmail.com?subject=Greetings Mail from our Website"
-            target="_blank">
-            <img class="nav-img" src="./docs/img/email.webp" />
-          </a>
-        </li>
-        <li>
-          <a class="text-muted" href="https://www.linkedin.com/in/aashay-chapatwala/" target="_blank">
-            <img class="nav-img" src="./docs/img/linkedin-footer.png" />
-          </a>
-        </li>
-        <li>
-          <a class="text-muted" href="https://join.skype.com/uQSg6W65KWP0" target="_blank">
-            <img class="nav-img" src="./docs/img/skype-footer.png"></img>
-          </a>
-        </li>
-        <li>
-          <a class="text-muted" href="https://github.com/Aashay-Chapatwala" target="_blank">
-            <img class="nav-img" src="./docs/img/github-footer.png"></img>
-          </a>
-        </li>
-        <li>
-          <a class="text-muted" href="https://twitter.com/Aashay_C" target="_blank">
-            <img class="nav-img" src="./docs/img/twitter-footer.png"></img>
-          </a>
-        </li>
-      </ul>
-      <div style="padding-left: 300px;">
-        <strong>Vistor Count</strong>
-        <a href='https://bachelorthesiswritingservice.com/'>https://bachelorthesiswritingservice.com</a>
-        <script type='text/javascript'
-          src='https://www.freevisitorcounters.com/auth.php?id=b26ee8ab1913ec4ed67446fc9f06e6534f0b6b37'></script>
-        <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/816866/t/5"></script>
-      </div>
-    </div>
-    <div class="col-md row">
-      <small class="mb-3 text-muted col-6">
-        © Copyright 2021
-        <img class="nav-img" src="./docs/img/favicon.png">
-      </small>
-
-
-    </div>
-    </div>
-  </footer>
-
-
-  <!-- Bootstrap core JavaScript
-    ================================================== -->
-  <!-- Placed at the end of the document so the pages load faster -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-  <script src="./docs/js/popper.min.js"></script>
-  <script src="./docs/js/bootstrap.min.js"></script>
-  <script src="./docs/js/holder.min.js"></script>
-  <script>
-    Holder.addTheme('thumb', {
-      bg: '#55595c',
-      fg: '#eceeef',
-      text: 'Thumbnail'
-    });
-    $('#myModal').on('shown.bs.modal', function () {
-      $('[data-toggle="tooltip"]').tooltip().remove();
-      $('#myInput').trigger('focus');
-    })
-    $(function () {
-      $('[data-toggle="tooltip"]').tooltip()
-    })
-  </script>
-
+      <span>© <span id="current-year"></span> Aashay Chapatwala</span>
+      <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+    </footer>
+    <script src="./docs/js/portfolio.js" defer></script>
+  </body>
 </html>
